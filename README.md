@@ -45,6 +45,8 @@ Technical support and training debugging
 
 📧 Contact:
 
+www.adamoualhou25@gmail.com
+
 zhouwenjun@swpu.edu.cn
 
 ⚠️ Usage Notice
